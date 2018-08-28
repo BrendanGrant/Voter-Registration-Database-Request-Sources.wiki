@@ -41,12 +41,13 @@
 | Rhode Island | | |
 | South Carolina | | http://www.state.sc.us/scsec/salelist.htm	https://info.scvotes.sc.gov/eng/voterinquiry/VoterInformationRequest.aspx?PageMode=VoterInfo |
 | South Dakota | 2500 | https://lincolncountysd.org/userfiles/file/Election/VoterFileRequestForm.pdf	https://sos.sd.gov/elections/VIPLogin.aspx | 
-| Tennessee | | |
+| Tennessee | | https://www.sos.state.tx.us/elections/forms/pi.pdf |
 | Texas | | |
 | Utah | 1050 | https://elections.utah.gov/voterdatabase |
 | Vermont | | |
 | Virginia | | |
 | Washington | Free | https://www.sos.wa.gov/elections/vrdb-download-form.aspx |
-| West Virginia | | |
-| Wisconsin | | |
+| West Virginia | | https://sos.wv.gov/elections/Pages/Voter_Registration_Data_Request.aspx |
+| Wisconsin | ~12k | https://elections.wi.gov/clerks/svrs/voter-data
+https://badgervoters.wi.gov/ |
 | Wyoming	| | http://soswy.state.wy.us/Forms/Elections/General/VoterProductOrderForm.pdf
