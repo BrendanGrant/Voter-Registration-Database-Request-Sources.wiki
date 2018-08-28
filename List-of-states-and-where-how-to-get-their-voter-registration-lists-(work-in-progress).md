@@ -48,6 +48,5 @@
 | Virginia | | |
 | Washington | Free | https://www.sos.wa.gov/elections/vrdb-download-form.aspx |
 | West Virginia | | https://sos.wv.gov/elections/Pages/Voter_Registration_Data_Request.aspx |
-| Wisconsin | ~12k | https://elections.wi.gov/clerks/svrs/voter-data
-https://badgervoters.wi.gov/ |
+| Wisconsin | ~12k | https://elections.wi.gov/clerks/svrs/voter-data	https://badgervoters.wi.gov/ |
 | Wyoming	| | http://soswy.state.wy.us/Forms/Elections/General/VoterProductOrderForm.pdf
