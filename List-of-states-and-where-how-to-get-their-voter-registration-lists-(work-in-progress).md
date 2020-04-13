@@ -1,3 +1,5 @@
+Useful reference to integrate later: https://www.ncsl.org/research/elections-and-campaigns/access-to-and-use-of-voter-registration-lists.aspx
+
 | State  | Cost | Links |
 | ------------- | ------------- | ------------- |
 | Alabama | | |
